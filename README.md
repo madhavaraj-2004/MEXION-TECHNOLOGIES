@@ -1,5 +1,7 @@
 # MEXION TECHNOLOGIES website
 
+Repository: `MEXION-TECHNOLOGIES`
+
 Static multipage business website for MEXION TECHNOLOGIES. The site uses semantic HTML, CSS, Bootstrap 5.3 from a CDN, Bootstrap Icons, Google Fonts, and vanilla JavaScript. No build step or backend is required.
 
 ## Features
